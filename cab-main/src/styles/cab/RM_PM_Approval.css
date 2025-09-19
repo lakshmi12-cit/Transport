@@ -1,0 +1,798 @@
+/* Container stays centered and wide */
+.rm-pm-container { 
+  position: relative;
+  background: #f9fafb;
+  padding: 28px 32px 24px 32px;
+  border-radius: 16px;
+  min-width: 900px;
+  margin: 16px auto;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Main form content hugs the left */
+.rm-pm-main { 
+   margin-left: 0;
+   margin-right: auto;
+   display: flex; 
+  flex-direction: column; 
+  align-items: flex-start; 
+}
+
+/* Form sections and labels */
+.form-section {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.section-label {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111827;
+  margin-bottom: 12px;
+  display: block;
+  text-align: left;
+}
+
+.input-label {
+  font-weight: 700;
+  font-size: 14px;
+  color: #111827;
+  margin-bottom: 8px;
+  display: block;
+  text-align: left;
+}
+
+/* === ADDED FOR DYNAMIC BOLD FIELDS === */
+.bold-label {
+  font-weight: 700 !important;
+  color: #232e3e !important;
+}
+.trip-schedule-label.bold-label {
+  font-weight: 700 !important;
+  color: #232e3e !important;
+}
+/* ============================ */
+
+.required-star {
+  color: #F44336;
+  font-size: 14px;
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+/* Radio group */
+.custom-radio-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-top: 4px;
+}
+
+/* Three column layout for some booking details */
+.rm-pm-container .booking-details-row.three-cols {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: nowrap;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.rm-pm-container .booking-details-row.three-cols .booking-col {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Booking/details rows: 2 columns per row, hugging left */
+.rm-pm-container .booking-details-row,
+.rm-pm-container .contact-details-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: nowrap;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Each column: fixed width for proper placement */
+.booking-col {
+  flex: 1;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* === COMMENT SECTION - FORCE WHITE BACKGROUND FOR ALL CAB TYPES === */
+.comment-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #D0D5DD !important;
+  border-radius: 8px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 100px !important;
+  height: auto !important;
+  font-size: 16px !important;
+  color: #111827 !important;
+  padding: 16px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 18px !important;
+  resize: vertical !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Remove Material-UI borders and outlines to prevent double border */
+.comment-input.MuiInputBase-root,
+.comment-input .MuiInputBase-root {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.comment-input .MuiOutlinedInput-root,
+.comment-input.MuiOutlinedInput-root {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.comment-input .MuiOutlinedInput-notchedOutline,
+.comment-input.MuiOutlinedInput-notchedOutline,
+.comment-input *[class*="MuiOutlinedInput-notchedOutline"],
+.comment-input *[class*="notchedOutline"] {
+  border: none !important;
+  outline: none !important;
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Remove any fieldset borders that might be causing double borders */
+.comment-input fieldset,
+.comment-input .MuiOutlinedInput-root fieldset,
+.comment-input legend {
+  border: none !important;
+  outline: none !important;
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Override ALL possible Material-UI and custom styling for comment */
+.comment-input.MuiInputBase-root,
+.comment-input .MuiInputBase-root,
+.comment-input .MuiInputBase-input,
+.comment-input input,
+.comment-input textarea,
+.rm-pm-container .comment-input,
+.rm-pm-container .comment-input.MuiInputBase-root,
+.rm-pm-container .comment-input .MuiInputBase-root,
+.rm-pm-container .comment-input .MuiInputBase-input,
+.rm-pm-container .comment-input input,
+.rm-pm-container .comment-input textarea,
+.comment-input .MuiInputBase-input[data-testid],
+.comment-input .MuiInputBase-inputMultiline {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: none !important;
+  color: #111827 !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+  padding: 16px !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Override any cab-type specific styling for comment - ALWAYS WHITE */
+.rm-pm-container[data-cab-type="Late Night"] .comment-input,
+.rm-pm-container[data-cab-type="Weekend/Holiday"] .comment-input,
+.rm-pm-container[data-cab-type="Adhoc"] .comment-input,
+.late-night-input-white.comment-input,
+.weekend-adhoc-input-gray.comment-input,
+.late-night-reason-white.comment-input,
+.weekend-adhoc-reason-gray.comment-input,
+.rm-pm-container[data-cab-type="Late Night"] .comment-input .MuiInputBase-input,
+.rm-pm-container[data-cab-type="Weekend/Holiday"] .comment-input .MuiInputBase-input,
+.rm-pm-container[data-cab-type="Adhoc"] .comment-input .MuiInputBase-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #D0D5DD !important;
+  color: #111827 !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Placeholder styling for comment section */
+.comment-input::placeholder,
+.comment-input .MuiInputBase-input::placeholder,
+.comment-input textarea::placeholder {
+  color: #9CA3AF !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Focus state for comment section */
+.comment-input:focus,
+.comment-input .MuiInputBase-input:focus,
+.comment-input.Mui-focused,
+.comment-input .Mui-focused {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 2px solid #2596FF !important;
+  box-shadow: 0 0 0 3px rgba(37, 150, 255, 0.1) !important;
+  outline: none !important;
+}
+
+/* Remove Material-UI focus outlines */
+.comment-input:focus .MuiOutlinedInput-notchedOutline,
+.comment-input.Mui-focused .MuiOutlinedInput-notchedOutline,
+.comment-input .Mui-focused .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  outline: none !important;
+  display: none !important;
+}
+
+/* Remove any potential duplicate comment inputs */
+.form-section .comment-input + .comment-input {
+  display: none !important;
+}
+
+/* Final override to ensure comment section is ALWAYS white regardless of any other styling */
+.rm-pm-container .comment-input,
+.rm-pm-container .comment-input *,
+.rm-pm-container[data-cab-type] .comment-input,
+.rm-pm-container[data-cab-type] .comment-input * {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-color: #D0D5DD !important;
+}
+
+/* Remove any potential duplicate comment inputs */
+.form-section .comment-input + .comment-input {
+  display: none !important;
+}
+
+/* Remove underline from links inside comment-input */
+.comment-input a {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+/* === LATE NIGHT WHITE BACKGROUND CLASSES === */
+.late-night-input-white,
+.late-night-timing-white,
+.late-night-reason-white {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 8px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #111827 !important;
+  width: 100% !important;
+  height: 48px !important;
+  box-sizing: border-box !important;
+  margin-bottom: 0 !important;
+  display: block !important;
+}
+
+.late-night-reason-white {
+  height: 100px !important;
+  padding: 16px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 18px !important;
+}
+
+.late-night-select-white,
+.late-night-project-white {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 8px !important;
+  min-height: 48px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin-bottom: 0 !important;
+}
+
+.late-night-select-white .MuiSelect-select,
+.late-night-project-white .MuiSelect-select {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  font-size: 14px !important;
+  padding: 14px 16px !important;
+  border-radius: 8px !important;
+}
+
+.late-night-select-white .MuiOutlinedInput-root,
+.late-night-project-white .MuiOutlinedInput-root {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #E5E7EB !important;
+}
+
+.late-night-select-white .MuiOutlinedInput-notchedOutline,
+.late-night-project-white .MuiOutlinedInput-notchedOutline {
+  border-color: #E5E7EB !important;
+}
+
+.late-night-date-white,
+.late-night-time-white {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  color: #111827 !important;
+  width: 210px !important;
+  height: 53px !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.late-night-date-white .MuiInputBase-input,
+.late-night-time-white .MuiInputBase-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+  padding: 1px 16px !important;
+  height: 56px !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* === WEEKEND/ADHOC GRAY BACKGROUND CLASSES === */
+.weekend-adhoc-input-gray,
+.weekend-adhoc-timing-gray,
+.weekend-adhoc-reason-gray {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 8px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  width: 100% !important;
+  height: 48px !important;
+  box-sizing: border-box !important;
+  margin-bottom: 0 !important;
+  display: block !important;
+}
+
+.weekend-adhoc-reason-gray {
+  height: 100px !important;
+  padding: 16px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 18px !important;
+}
+
+.weekend-adhoc-select-gray,
+.weekend-adhoc-project-gray {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 8px !important;
+  min-height: 48px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin-bottom: 0 !important;
+}
+
+.weekend-adhoc-select-gray .MuiSelect-select,
+.weekend-adhoc-project-gray .MuiSelect-select {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  color: #64748b !important;
+  font-size: 14px !important;
+  padding: 14px 16px !important;
+  border-radius: 8px !important;
+}
+
+.weekend-adhoc-select-gray .MuiOutlinedInput-root,
+.weekend-adhoc-project-gray .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+}
+
+.weekend-adhoc-select-gray .MuiOutlinedInput-notchedOutline,
+.weekend-adhoc-project-gray .MuiOutlinedInput-notchedOutline {
+  border-color: #D0D0D0 !important;
+}
+
+.weekend-adhoc-date-gray,
+.weekend-adhoc-time-gray {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  color: #64748b !important;
+  width: 210px !important;
+  height: 53px !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.weekend-adhoc-date-gray .MuiInputBase-input,
+.weekend-adhoc-time-gray .MuiInputBase-input {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  color: #64748b !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+  padding: 1px 16px !important;
+  height: 56px !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Transport Details Row: 3 columns in a row */
+.rm-pm-container .transport-details-row {
+  display: flex;
+  width: 100%;
+  gap: 24px;
+  margin-bottom: 18px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Each field in the transport row */
+.rm-pm-container .transport-col {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Trip Schedule (date+time) wrapper column */
+.transport-col.trip-schedule-wrapper {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Trip Schedule for label */
+.trip-schedule-label {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1A253C;
+  margin-bottom: 8px;
+  display: block;
+  text-align: left;
+}
+
+.trip-schedule-row {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+/* Base date and time input styling */
+.rm-pm-container .trip-date-input,
+.rm-pm-container .trip-time-input {
+  background: #ffffff !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  color: #111827 !important;
+  width: 210px !important;
+  height: 53px !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.rm-pm-container .trip-date-input .MuiInputBase-root,
+.rm-pm-container .trip-time-input .MuiInputBase-root {
+  border: none;
+  background: transparent;
+}
+
+.rm-pm-container .trip-date-input .MuiOutlinedInput-root,
+.rm-pm-container .trip-time-input .MuiOutlinedInput-root {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+}
+
+.rm-pm-container .trip-date-input .MuiInputBase-input,
+.rm-pm-container .trip-time-input .MuiInputBase-input {
+  background: #ffffff !important;
+  color: #1A253C !important;
+  font-size: 16px !important;
+  font-family: 'Inter', sans-serif !important;
+  padding: 1px 16px !important;
+  height: 56px !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.rm-pm-container .trip-date-input .MuiOutlinedInput-notchedOutline,
+.rm-pm-container .trip-time-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Picker icons (calendar and time) */
+.rm-pm-container .trip-date-input .MuiSvgIcon-root,
+.trip-time-input .MuiSvgIcon-root {
+  color: #6C768B !important;
+  font-size: 22px !important;
+  margin-right: 8px !important;
+  margin-left: 8px !important;
+}
+
+/* For custom calendar icon images */
+.trip-date-input .calendar-icon,
+.trip-time-input .calendar-icon {
+  width: 22px !important;
+  height: 22px !important;
+  filter: grayscale(50%);
+  margin-right: 8px !important;
+  margin-left: 8px !important;
+}
+
+/* Remove any extra margin between the two inputs */
+.trip-date-input + .trip-time-input {
+  margin-left: 0 !important;
+}
+
+/* Redirect to PM row: 2 columns, left aligned */
+.redirect-pm-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+  width: 100%;
+}
+
+.redirect-checkbox {
+  margin-right: 8px;
+  color: #2596FF !important;
+}
+
+.redirect-checkbox-label {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.45;
+  letter-spacing: -0.005em;
+  color: #2596FF;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Project and Transfer to PM row: project input stretches, button on right */
+.pm-project-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.pm-project-col {
+  flex: 1 1 auto;
+}
+
+.transfer-pm-btn {
+  height: 40px !important;
+  font-size: 15px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  margin-left: 12px;
+  color: #2596FF !important;
+}
+
+/* Action buttons row */
+.submit-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+  gap: 12px;
+  width: 100%;
+}
+
+.reject-btn {
+  background: #ffffff !important;
+  color: #29ABE2 !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  min-width: 100px !important;
+  height: 40px !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  border: 1px solid #29ABE2 !important;
+}
+
+.approval-btn {
+  background: #29ABE2 !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  min-width: 100px !important;
+  height: 40px !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Transfer Workflow Section */
+.transfer-workflow-section {
+  background: #EFF6FF;
+  border-radius: 8px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 46px;
+  box-sizing: border-box;
+  margin-top: 36px;
+  margin-bottom: 0;
+  position: static;
+}
+
+.transfer-workflow-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.transfer-workflow-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.transfer-workflow-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #020202;
+}
+
+.transfer-arrow-btn,
+.MuiIconButton-root.transfer-arrow-btn {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  min-width: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+.transfer-arrow-btn {
+  background: none !important;
+  min-width: 0 !important;
+  margin-left: auto;
+}
+
+.transfer-arrow-icon {
+  font-size: 22px !important;
+  color: #111827 !important;
+  font-weight: 500 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+}
+
+/* For the policies row at the bottom */
+.policies-row {
+  width: 100%;
+  padding: 24px 32px;
+  color: #232323;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  background: transparent;
+  border-radius: 0 0 16px 16px;
+  margin-top: 0;
+  gap: 8px;
+}
+
+.policies-row .policies-icon {
+  margin-right: 8px;
+  font-size: 24px;
+}
+
+.cab-timing-row {
+  width: 100%;
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.cab-timing-input {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+  background: #ffffff;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 16px 44px 16px 16px; /* right padding for icon */
+  height: 48px;
+  color: #1A253C;
+  outline: none;
+  box-shadow: none;
+  display: block;
+}
+
+.cab-timing-row .clock-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  color: #6C768B;
+  opacity: 0.8;
+}
+
+/* 🚀 Remove inner MUI box from DatePicker + TimePicker */
+.MuiOutlinedInput-root {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+.mobile-note-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.mobile-note-text {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* Note Pin Styles */
+.rm-pm-note-pin {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.rm-pm-note-pin-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.rm-pm-note-pin:hover .rm-pm-note-pin-icon {
+  opacity: 1;
+}

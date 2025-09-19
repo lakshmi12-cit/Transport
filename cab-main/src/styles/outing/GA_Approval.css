@@ -1,0 +1,1018 @@
+/* Outer Container */
+.ga-approval-outer-container {
+  position: relative;
+  background: #f9fafb;
+  padding: 24px 32px;
+  border-radius: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+/* Main Layout */
+.ga-approval-main-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Left Form Section */
+.ga-approval-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Grid Layout for Form + Quote Box */
+.ga-top-grid {
+  display: grid;
+  grid-template-columns: calc(100% - 420px) 400px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Form Rows */
+.ga-location-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.ga-booking-row,
+.ga-booking-row-second,
+.ga-contact-row {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ga-booking-row {
+  grid-template-columns: 1fr 1fr;
+}
+
+.ga-booking-row-second {
+  grid-template-columns: 1fr 1fr;
+}
+
+.ga-contact-row {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Section Headers - BOLD */
+.section-label {
+  font-weight: 700 !important;
+  font-size: 16px;
+  color: #1f2937;
+  margin-bottom: 8px;
+  margin-top: 20px;
+  letter-spacing: 0.2px;
+}
+
+/* Input Labels - BOLD */
+.input-label,
+.input-label-updated {
+  font-size: 13px;
+  font-weight: 700 !important;
+  margin-bottom: 6px;
+  margin-top: 0;
+  color: #111827;
+}
+
+.input-label-updated {
+  font-size: 14px;
+  font-weight: 700 !important;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+/* Form Columns */
+.booking-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Inputs */
+.ga-approval-outer-container .input-base,
+.ga-approval-outer-container .input-base-updated {
+  background: #ffffff !important;
+  border: 1px solid #d0d5dd !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #111827 !important;
+  margin-bottom: 8px !important;
+  min-height: 44px !important;
+  box-sizing: border-box !important;
+}
+
+/* Location Details Inputs - Special Background */
+.ga-approval-outer-container .ga-location-row .input-base.disabled-input,
+.ga-approval-outer-container .ga-location-row .input-select.disabled-input {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.ga-location-row .input-select.disabled-input .MuiSelect-select {
+  padding: 12px 14px !important;
+  background: #EEEEEE !important;
+  border: none !important;
+  height: 20px !important;
+  min-height: 20px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.ga-location-row .input-select.disabled-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+}
+
+.ga-location-row .input-select.disabled-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Date and Time Inputs - Location Section */
+.ga-location-row .date-input {
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+}
+
+.ga-location-row .date-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: none !important;
+  border-radius: 6px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.ga-location-row .date-input .MuiOutlinedInput-input {
+  padding: 0 14px !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  height: 42px !important;
+  line-height: 42px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.ga-location-row .date-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Booking Details and Contact Details Inputs - #EEEEEE BACKGROUND */
+.ga-booking-row .input-base,
+.ga-booking-row .input-select,
+.ga-booking-row-second .input-base,
+.ga-booking-row-second .input-select,
+.ga-contact-row .input-base,
+.ga-contact-row .input-select {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+/* Material-UI components for booking details */
+.ga-booking-row .input-select .MuiInputBase-root,
+.ga-booking-row-second .input-select .MuiInputBase-root,
+.ga-contact-row .input-select .MuiInputBase-root {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  height: 100% !important;
+}
+
+.ga-booking-row .input-select .MuiSelect-select,
+.ga-booking-row-second .input-select .MuiSelect-select,
+.ga-contact-row .input-select .MuiSelect-select {
+  padding: 12px 14px !important;
+  background: #EEEEEE !important;
+  border: none !important;
+  height: 20px !important;
+  min-height: 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  color: #64748b !important;
+}
+
+.ga-booking-row .input-select .MuiOutlinedInput-notchedOutline,
+.ga-booking-row-second .input-select .MuiOutlinedInput-notchedOutline,
+.ga-contact-row .input-select .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  display: none !important;
+}
+
+/* Time Inputs for Team Outing - #EEEEEE Background */
+.ga-booking-row-second .time-input {
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+}
+
+.ga-booking-row-second .time-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: none !important;
+  border-radius: 6px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.ga-booking-row-second .time-input .MuiInputBase-root {
+  background: #EEEEEE !important;
+}
+
+.ga-booking-row-second .time-input .MuiTextField-root {
+  background: #EEEEEE !important;
+}
+
+.ga-booking-row-second .time-input .MuiTextField-root .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+}
+
+.ga-booking-row-second .time-input .MuiOutlinedInput-input {
+  padding: 0 14px !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  height: 42px !important;
+  line-height: 42px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.ga-booking-row-second .time-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Quote Section */
+.ga-quote-section-updated {
+  background: #fff;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  min-width: 380px;
+  max-width: 400px;
+  flex-shrink: 0;
+  align-self: flex-start;
+  height: fit-content;
+  position: relative;
+  top: 190px;
+  right: 30px;
+}
+
+.quote-header-updated {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.info-svg-icon-updated {
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  filter: invert(34%) sepia(81%) saturate(2251%) hue-rotate(190deg) brightness(96%) contrast(92%);
+}
+
+.quote-title-updated {
+  font-weight: 600;
+  font-size: 16px;
+  color: #2563eb;
+  letter-spacing: 0.3px;
+}
+
+.quote-note-updated {
+  font-size: 13px;
+  color: #3b82f6;
+  margin-bottom: 12px;
+  margin-left: 2px;
+  font-weight: 400;
+}
+
+.quote-table-updated {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+}
+
+.quote-table-updated th,
+.quote-table-updated td {
+  border: 1px solid #e4e7ec;
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 400;
+}
+
+.quote-table-updated th {
+  background: #f3f6fa;
+  font-weight: 500;
+  color: #555;
+  font-size: 13px;
+}
+
+.quote-total-row-updated td,
+.quote-total-cell-updated {
+  font-weight: 700;
+  background: #f6fafe;
+  color: #2563eb;
+}
+
+/* Team Lunch Specific Styles */
+.team-lunch-location-row,
+.team-lunch-booking-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.team-lunch-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-lunch-input {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin-bottom: 8px !important;
+}
+
+.team-lunch-input .MuiSelect-select {
+  padding: 12px 14px !important;
+  background: #EEEEEE !important;
+  border: none !important;
+  height: 20px !important;
+  min-height: 20px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.team-lunch-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+}
+
+.team-lunch-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Personal Details Section - Exact match to image */
+.team-lunch-personal-details-section {
+  margin-bottom: 32px;
+}
+
+.team-lunch-personal-row-updated {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 800px;
+  margin-bottom: 0;
+}
+
+.team-lunch-personal-col-updated {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.personal-details-input-updated {
+  width: 100% !important;
+  height: 48px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0 14px !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.personal-details-input-updated input,
+.personal-details-input-updated .MuiInputBase-input {
+  background: transparent !important;
+  color: #374151 !important;
+  padding: 0 !important;
+  border: none !important;
+  height: 100% !important;
+  font-size: 14px !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Admin / Trip Details Section - Exact match to image */
+.team-lunch-admin-details-section {
+  margin-bottom: 32px;
+}
+
+.team-lunch-admin-row-updated {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 20px;
+  align-items: flex-end;
+}
+
+.team-lunch-admin-col-updated {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-lunch-admin-col-updated.add-button-col {
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+}
+
+.admin-trip-input-updated {
+  width: 100% !important;
+  height: 48px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+.admin-trip-input-updated input,
+.admin-trip-input-updated .MuiInputBase-input {
+  background: transparent !important;
+  color: #374151 !important;
+  padding: 0 14px !important;
+  border: none !important;
+  height: 100% !important;
+  font-size: 14px !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.admin-trip-input-updated .MuiSelect-select {
+  background: transparent !important;
+  color: #374151 !important;
+  padding: 0 14px !important;
+  border: none !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  font-size: 14px !important;
+}
+
+.admin-trip-input-updated .MuiOutlinedInput-root {
+  background: transparent !important;
+  border: none !important;
+  height: 48px !important;
+  padding: 0 !important;
+}
+
+.admin-trip-input-updated .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  display: none !important;
+}
+
+/* Add Button - Compact styling to match image */
+.add-btn-final {
+  background: #ffffff !important;
+  color: #29ABE2 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  padding: 6px 12px !important;
+  height: 32px !important;
+  width: auto !important;
+  min-width: 60px !important;
+  max-width: 80px !important;
+  border: 1px solid #29ABE2 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  flex-shrink: 0 !important;
+  position: relative;
+  right: 350px !important;
+}
+
+.add-btn-final:hover {
+  background: rgba(41, 171, 226, 0.08) !important;
+  border-color: #29ABE2 !important;
+  color: #29ABE2 !important;
+}
+
+.add-btn-final img {
+  filter: invert(52%) sepia(91%) saturate(1786%) hue-rotate(174deg) brightness(99%) contrast(87%);
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Vehicle List Table */
+.vehicle-list-table {
+  margin-bottom: 24px;
+}
+
+.team-lunch-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.team-lunch-table th {
+  background: #f8fafc;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.team-lunch-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.team-lunch-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.team-lunch-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Team Lunch Date and Time Inputs */
+.team-lunch-date-input,
+.team-lunch-time-input {
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  overflow: hidden !important;
+}
+
+.team-lunch-date-input .MuiOutlinedInput-root,
+.team-lunch-time-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: none !important;
+  border-radius: 6px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Additional specific targeting for TimePicker components */
+.team-lunch-time-input .MuiInputBase-root {
+  background: #EEEEEE !important;
+}
+
+.team-lunch-time-input .MuiTextField-root {
+  background: #EEEEEE !important;
+}
+
+.team-lunch-time-input .MuiTextField-root .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+}
+
+.team-lunch-date-input .MuiOutlinedInput-input,
+.team-lunch-time-input .MuiOutlinedInput-input {
+  padding: 0 14px !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  height: 42px !important;
+  line-height: 42px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.team-lunch-date-input .MuiOutlinedInput-notchedOutline,
+.team-lunch-time-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Project Details Input */
+.project-details-input {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  padding: 10px 12px !important;
+  font-size: 14px !important;
+  color: #64748b !important;
+  min-height: 38px !important;
+  max-height: 38px !important;
+  box-sizing: border-box !important;
+  width: 60% !important;
+  margin-bottom: 8px !important;
+}
+
+.project-details-input .MuiSelect-select {
+  padding: 10px 12px !important;
+  background: #EEEEEE !important;
+  border: none !important;
+  height: 18px !important;
+  min-height: 18px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.project-details-input .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  border: 1px solid #D0D0D0 !important;
+  border-radius: 6px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  max-height: 38px !important;
+}
+
+.project-details-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* PDF Preview Section */
+.ga-pdf-preview-updated {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border: 2px dashed #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  margin-bottom: 4px;
+  width: 440px;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+.pdf-svg-icon-updated {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.pdf-label-updated {
+  font-weight: 600;
+  color: #e5471e;
+  font-size: 15px;
+  margin-right: 4px;
+}
+
+.pdf-meta-updated {
+  font-size: 12px;
+  color: #6b7280;
+  margin-right: auto;
+}
+
+.pdf-download-btn-updated {
+  background: none;
+  box-shadow: none;
+  color: #e5471e;
+}
+
+.download-svg-icon-updated {
+  width: 22px;
+  height: 22px;
+}
+
+/* Approval Checkbox */
+.approval-checkbox-row-updated {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+  margin-top: 0;
+}
+
+.approval-checkbox-label-updated {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Comment Inputs */
+.main-comment-input {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 80px !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d0d5dd !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  color: #111827 !important;
+  padding: 12px 14px !important;
+  line-height: 1.4 !important;
+  margin-bottom: 8px !important;
+  resize: vertical !important;
+}
+
+.main-comment-input textarea {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.main-comment-input .MuiInputBase-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Transfer Workflow */
+.transfer-to-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d0d5dd !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 14px !important;
+  color: #111827 !important;
+  min-height: 44px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin-bottom: 8px !important;
+}
+
+.transfer-to-input input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.transfer-to-input .MuiInputBase-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.transfer-comment-input {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 80px !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d0d5dd !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  color: #111827 !important;
+  padding: 12px 14px !important;
+  line-height: 1.4 !important;
+  margin-bottom: 8px !important;
+  resize: vertical !important;
+}
+
+.transfer-comment-input textarea {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+.transfer-comment-input .MuiInputBase-input {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Submit/Reject Buttons */
+.ga-submit-btn-row-updated {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 24px;
+}
+
+.ga-reject-btn-updated {
+  border: 1.5px solid #29ABE2 !important;
+  color: #29ABE2 !important;
+  font-weight: 500 !important;
+  border-radius: 7px !important;
+  text-transform: none !important;
+  background: #fff !important;
+  min-width: 90px;
+  height: 36px !important;
+}
+
+.ga-submit-btn-updated {
+  background:#29ABE2!important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 7px !important;
+  text-transform: none !important;
+  min-width: 90px;
+  height: 36px !important;
+}
+
+/* Transfer Section */
+.ga-transfer-section-updated {
+  margin-top: 32px;
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.transfer-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  margin-top: 8px;
+  background-color: #EFF6FF;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+.transfer-svg-icon {
+  width: 20px;
+  height: 20px;
+  filter: invert(36%) sepia(81%) saturate(2251%) hue-rotate(190deg) brightness(96%) contrast(92%);
+}
+
+.transfer-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #151616;
+  letter-spacing: 0.3px;
+}
+
+.ga-transfer-btn-row-updated {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.ga-transfer-btn-updated {
+  background: transparent !important;
+  color: #29ABE2 !important;
+  font-weight: 600 !important;
+  border: 1px solid #29ABE2 !important;
+  border-radius: 7px !important;
+  text-transform: none !important;
+  min-width: 110px;
+  height: 36px !important;
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.ga-transfer-btn-updated:hover {
+  background: #e0f7fa !important;
+  border-color: #29ABE2 !important;
+  color: #29ABE2 !important;
+}
+
+.transfer-btn-svg-icon {
+  width: 18px;
+  height: 18px;
+  color: #29ABE2;
+}
+
+/* Required Star */
+.required-star {
+  color: #F44336;
+  font-size: 14px;
+  font-weight: 700 !important;
+  margin-left: 2px;
+}
+
+/* Icons */
+.distance-svg-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.6;
+  margin-left: 8px;
+}
+
+.calendar-svg-icon,
+.clock-svg-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.6;
+}
+
+.location-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.6;
+}
+
+/* Input Labels for Team Lunch sections - BOLD */
+.team-lunch-personal-col-updated .input-label,
+.team-lunch-admin-col-updated .input-label {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  color: #374151 !important;
+  margin-bottom: 6px !important;
+  margin-top: 0 !important;
+}
+
+/* Ensure all Team Lunch labels are bold */
+.team-lunch-personal-row .input-label,
+.team-lunch-admin-section .input-label {
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+}
+
+/* Remove conflicting styles */
+.team-lunch-personal-details-section .MuiInputBase-root::before,
+.team-lunch-personal-details-section .MuiInputBase-root::after,
+.team-lunch-admin-details-section .MuiInputBase-root::before,
+.team-lunch-admin-details-section .MuiInputBase-root::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Note Pin Styles */
+.outing-ga-note-pin {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.outing-ga-note-pin-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.outing-ga-note-pin:hover .outing-ga-note-pin-icon {
+  opacity: 1;
+}

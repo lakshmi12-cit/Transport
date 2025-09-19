@@ -1,0 +1,715 @@
+/* GA Approval Styles */
+.ga-approval-container {
+  position: relative;
+  width: 100% !important;
+  max-width: 1392px !important;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f9fafb !important;
+}
+
+.ga-approval-main {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+}
+
+.ga-approval-left {
+  flex: 1;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* Form Sections */
+.ga-form-section {
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.ga-section-label {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+/* Details Sections */
+.ga-details-section {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.ga-details-section-label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+  margin-bottom: 16px;
+}
+
+.ga-field-label {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+  font-weight: 500;
+  display: block;
+}
+
+.ga-required {
+  color: #ef4444;
+}
+
+/* Cab Type */
+.ga-cab-type {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ga-cab-type-text {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Transport Type Radio Group */
+.ga-transport-radio-group {
+  margin-bottom: 12px;
+}
+
+.ga-transport-radio-group .MuiFormControlLabel-root {
+  margin-right: 32px;
+}
+
+.ga-transport-radio-group .MuiFormControlLabel-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Upload Section */
+.ga-upload-section {
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.ga-input-label {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.ga-attachments-container {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.ga-attachment-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 48px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.ga-pdf-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.ga-attachment-info {
+  flex: 1;
+}
+
+.ga-attachment-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.ga-attachment-meta {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.ga-download-btn {
+  padding: 4px;
+}
+
+.ga-download-btn img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Flight Details Layout - Improved Full Width */
+.ga-flight-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 0px;
+  margin-bottom: 20px;
+  align-items: end;
+  width: 100%;
+}
+
+.ga-flight-time-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ga-flight-number-field {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  height: 150px;
+  position: relative;
+  left: -400px;
+  top: 70px;
+}
+
+.ga-datetime-row {
+  display: flex;
+  gap: 16px;
+  width: 100%;
+}
+
+/* Address Row Layout - Full Width */
+.ga-address-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.ga-address-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Contact Details Layout - Full Width */
+.ga-contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.ga-contact-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ga-mobile-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ga-checkbox {
+  padding: 0 !important;
+  margin-right: 4px !important;
+}
+
+.ga-note-text {
+  font-size: 11px;
+  color: #29ABE2;
+  line-height: 1.3;
+}
+
+/* Trip Details Layout - Full Width */
+.ga-trip-radio-group {
+  margin-bottom: 16px;
+}
+
+.ga-trip-radio-group .MuiFormControlLabel-root {
+  margin-right: 32px;
+}
+
+.ga-trip-radio-group .MuiFormControlLabel-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.ga-trip-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 24px;
+  margin-bottom: 20px;
+  align-items: end;
+  width: 100%;
+}
+
+.ga-trip-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ga-trip-schedule-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ga-vehicle-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.ga-vehicle-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Input Styles with #EEEEEE Background - Full Width */
+.ga-approval-container .ga-text-input {
+  width: 100% !important;
+  height: 40px !important;
+  background: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0 12px !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+}
+
+.ga-approval-container .ga-text-input input {
+  padding: 0 !important;
+  height: 100% !important;
+  border: none !important;
+  background: transparent !important;
+  color: #374151 !important;
+}
+
+/* Date and Time Pickers with #EEEEEE Background - Fixed */
+.ga-approval-container .ga-date-picker,
+.ga-approval-container .ga-time-picker {
+ /* Field */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 10px;
+isolation: isolate;
+
+width: 192px;
+height: 48px;
+margin-right: 16px; /* space to the right */
+margin-bottom: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+}
+
+.ga-approval-container .ga-date-picker .MuiOutlinedInput-root,
+.ga-approval-container .ga-time-picker .MuiOutlinedInput-root {
+  height: 40px !important;
+  width: 100% !important;
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  box-sizing: border-box !important;
+}
+
+.ga-approval-container .ga-date-picker .MuiOutlinedInput-input,
+.ga-approval-container .ga-time-picker .MuiOutlinedInput-input {
+  padding: 0 12px !important;
+  height: 38px !important;
+  line-height: 38px !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  background: transparent !important;
+  width: 100% !important;
+}
+
+.ga-approval-container .ga-date-picker .MuiOutlinedInput-notchedOutline,
+.ga-approval-container .ga-time-picker .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Additional targeting for Material-UI DatePicker and TimePicker components */
+.ga-approval-container .MuiTextField-root .MuiOutlinedInput-root {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  width: 100% !important;
+}
+
+.ga-approval-container .MuiTextField-root .MuiOutlinedInput-input {
+  background: transparent !important;
+  color: #374151 !important;
+  width: 100% !important;
+}
+
+/* Specific targeting for DatePicker and TimePicker in MUI */
+.ga-approval-container .MuiDatePicker-root .MuiInputBase-root,
+.ga-approval-container .MuiTimePicker-root .MuiInputBase-root,
+.ga-approval-container .MuiTextField-root .MuiInputBase-root {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  width: 100% !important;
+}
+
+/* Override all possible Material-UI date/time picker backgrounds */
+.ga-approval-container [class*="MuiDatePicker"] .MuiInputBase-root,
+.ga-approval-container [class*="MuiTimePicker"] .MuiInputBase-root,
+.ga-approval-container [class*="MuiTextField"] .MuiInputBase-root {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  width: 100% !important;
+}
+
+.ga-input-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.6;
+}
+
+/* Select with #EEEEEE Background - Full Width */
+.ga-approval-container .ga-select-input {
+  height: 40px !important;
+  width: 100% !important;
+  background: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.ga-approval-container .ga-select-input .MuiSelect-select {
+  padding: 0 12px !important;
+  height: 38px !important;
+  line-height: 38px !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  border: none !important;
+  background: transparent !important;
+  width: 100% !important;
+}
+
+.ga-approval-container .ga-select-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Comment Input with #EEEEEE Background - Full Width */
+.ga-approval-container .ga-comment-input {
+  width: 100% !important;
+  min-height: 70px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 10px 12px !important;
+  font-size: 14px !important;
+  color: #ffffff !important;
+  box-sizing: border-box !important;
+  resize: vertical !important;
+}
+
+.ga-approval-container .ga-comment-input textarea {
+  border: none !important;
+  background: transparent !important;
+  resize: none !important;
+  font-family: inherit !important;
+  color: #374151 !important;
+  width: 100% !important;
+}
+
+/* Vehicle List Table - Full Width */
+.ga-vehicle-list-table {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.ga-table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.ga-table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.ga-table-row:last-child {
+  border-bottom: none;
+}
+
+.ga-table-cell {
+  padding: 12px;
+  font-size: 14px;
+  color: #374151;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  min-width: 120px;
+}
+
+.ga-table-cell:last-child {
+  border-right: none;
+}
+
+.ga-table-header .ga-table-cell {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Action Buttons */
+.ga-action-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 32px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.ga-reject-btn {
+  background: #ffffff !important;
+  color: #64748b !important;
+  border: 1px solid #d1d5db !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 10px 28px !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+}
+
+.ga-reject-btn:hover {
+  background: #f8fafc !important;
+  border-color: #9ca3af !important;
+}
+
+.ga-approve-btn {
+  background: #29ABE2 !important;
+  color: white !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 10px 28px !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+}
+
+.ga-approve-btn:hover {
+  background: #29ABE2 !important;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ga-approval-container {
+    width: 100% !important;
+    padding: 16px;
+  }
+  
+  .ga-approval-main {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .ga-flight-row,
+  .ga-address-row,
+  .ga-contact-row,
+  .ga-trip-row,
+  .ga-vehicle-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .ga-datetime-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .ga-table-header,
+  .ga-table-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  
+  .ga-table-cell {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .ga-attachments-container {
+    flex-direction: column;
+  }
+
+  .ga-attachment-chip {
+    min-width: auto;
+  }
+}
+
+/* Force #EEEEEE background on all states */
+.ga-approval-container .MuiInputBase-root:hover,
+.ga-approval-container .MuiInputBase-root:focus,
+.ga-approval-container .MuiInputBase-root.Mui-focused,
+.ga-approval-container .MuiInputBase-root.Mui-disabled {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+}
+
+/* Override autofill styles that might interfere */
+.ga-approval-container input:-webkit-autofill,
+.ga-approval-container input:-webkit-autofill:hover,
+.ga-approval-container input:-webkit-autofill:focus {
+  background: #EEEEEE !important;
+  -webkit-box-shadow: 0 0 0 1000px #EEEEEE inset !important;
+  color: #374151 !important;
+}
+
+/* Final catch-all for any remaining white backgrounds */
+.ga-approval-container input,
+.ga-approval-container .MuiInputBase-input,
+.ga-approval-container .MuiOutlinedInput-input {
+  background: transparent !important;
+  color: #374151 !important;
+}
+
+/* Ensure parent containers have #EEEEEE background and full width */
+.ga-approval-container .MuiInputBase-root,
+.ga-approval-container .MuiOutlinedInput-root,
+.ga-approval-container .MuiTextField-root .MuiInputBase-root {
+  background: #EEEEEE !important;
+  background-color: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  width: 100% !important;
+}
+
+/* Override Material-UI Styles for #EEEEEE Background and Full Width */
+.ga-approval-container .MuiInputBase-root,
+.ga-approval-container .MuiOutlinedInput-root,
+.ga-approval-container .MuiSelect-root {
+  background: #EEEEEE !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  width: 100% !important;
+}
+
+.ga-approval-container .MuiInputBase-input,
+.ga-approval-container .MuiOutlinedInput-input,
+.ga-approval-container .MuiSelect-select {
+  background: transparent !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  width: 100% !important;
+}
+
+.ga-approval-container .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  display: none !important;
+}
+.transfer-workflow-section {
+  background: #EFF6FF;
+  border-radius: 8px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 46px;
+  box-sizing: border-box;
+  margin-top: 36px;
+  margin-bottom: 0;
+}
+
+.transfer-workflow-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.transfer-workflow-icon {
+  width: 22px;
+  height: 22px;
+  color: #6366F1; /* Make icon purple-ish (if SVG allows) */
+}
+
+.transfer-workflow-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: #020202;
+}
+
+.transfer-arrow-btn,
+.MuiIconButton-root.transfer-arrow-btn {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  min-width: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  display: inline-flex !important;
+  justify-content: center;
+  align-items: center;
+}
+
+.transfer-arrow-btn {
+  background: none !important;
+  min-width: 0 !important;
+  margin-left: auto;
+}
+
+.transfer-arrow-icon {
+  font-size: 22px !important;
+  color: #111827 !important;
+  font-weight: 500 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+}
+
+/* Note Pin Styles */
+.ga-note-pin {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.ga-note-pin-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.ga-note-pin:hover .ga-note-pin-icon {
+  opacity: 1;
+}

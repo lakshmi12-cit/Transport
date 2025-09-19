@@ -1,0 +1,727 @@
+/* Airport Employee Styles */
+.airport-employee-container {
+  width: 1392px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f9fafb !important;
+}
+
+.airport-employee-main {
+  display: flex;
+  gap: 30px;
+}
+
+.airport-employee-left {
+  flex: 1;
+  max-width: 750px;
+}
+
+.airport-employee-right {
+  width: 320px;
+  position: relative;
+}
+
+/* Form Sections */
+.airport-form-section {
+  margin-bottom: 20px;
+}
+
+.airport-section-label {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+/* Both Transport Type Sections */
+.airport-both-section {
+  margin-bottom: 24px;
+}
+
+/* Section label WITHOUT blue vertical line */
+.airport-both-section-label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+  margin-bottom: 12px;
+  background: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  line-height: 1.2;
+  border-left: none !important; /* Remove blue line */
+  padding-left: 0 !important;
+}
+
+.airport-input-label {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.airport-required {
+  color: #ef4444;
+}
+
+/* Cab Type */
+.airport-cab-type {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.airport-cab-type-text {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Transport Type Radio Group */
+.airport-transport-radio-group {
+  margin-bottom: 12px;
+}
+
+.airport-transport-radio-group .MuiFormControlLabel-root {
+  margin-right: 20px;
+}
+
+.airport-transport-radio-group .MuiFormControlLabel-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Upload Section - Horizontal Layout for Both */
+.airport-upload-section {
+  margin-bottom: 16px;
+}
+
+.airport-upload-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Both Transport Type - Horizontal Layout */
+.airport-upload-horizontal-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Attach Label for Horizontal Layout */
+.airport-attach-label-horizontal {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  border: 1px dashed #cbd5e1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 50px;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+
+/* Ticket Chip for Horizontal Layout */
+.airport-ticket-chip-horizontal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 48px;
+  flex-shrink: 0;
+}
+
+/* Regular styles for other layouts */
+.airport-attach-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  border: 1px dashed #cbd5e1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 50px;
+  justify-content: space-between;
+}
+
+.airport-upload-icon {
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+  flex-shrink: 0;
+}
+
+.airport-attach-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.8;
+  filter: none;
+}
+
+.airport-attach-text {
+  flex: 1;
+  text-align: left;
+  margin: 0 12px;
+}
+
+.airport-attach-title {
+  font-weight: 500;
+  font-size: 14px;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.airport-attach-sub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.airport-attach-btn {
+  text-transform: none !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  padding: 6px 12px !important;
+  min-width: 65px !important;
+  height: 30px !important;
+  background-color: transparent !important;
+  color: #00acc1 !important;
+  border: 1px solid #00acc1 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  flex-shrink: 0;
+}
+
+.airport-attach-btn:hover {
+  background-color: #f0f9ff !important;
+  border-color: #00acc1 !important;
+  box-shadow: none !important;
+}
+
+.airport-attach-btn-icon {
+  width: 14px;
+  height: 14px;
+}
+
+/* Regular Ticket Chip */
+.airport-ticket-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 48px;
+}
+
+.airport-pdf-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.airport-ticket-info {
+  flex: 1;
+}
+
+.airport-ticket-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.airport-ticket-meta {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.airport-remove-btn {
+  padding: 4px;
+}
+
+.airport-remove-btn img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Flight Details Row - Single row layout */
+.airport-flight-details-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: end;
+  width: 100%;
+}
+
+/* Two column layout for "From Bengaluru Airport" */
+.airport-flight-details-row:has(.airport-flight-field:nth-child(2):last-child) {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Both Transport Type - Flight Details Rows */
+.airport-flight-details-row-both {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: end;
+}
+
+/* Remove background from Arrival and Departure section headers */
+.airport-flight-details-row-both-arrival {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: end;
+}
+
+.airport-flight-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.airport-datetime-container {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  background: transparent !important;
+  padding: 0 !important;
+  align-items: stretch;
+}
+
+/* FIXED: Icons styling */
+.airport-icon {
+  width: 20px !important;
+  height: 20px !important;
+  opacity: 0.7 !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  position: relative !important;
+}
+
+/* FIXED: Compact Input Fields */
+.airport-employee-container .airport-input-base-compact {
+  height: 40px !important;
+  width: 100% !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.airport-employee-container .airport-input-base-compact input {
+  padding: 0 12px !important;
+  height: 100% !important;
+  width: 100% !important;
+  border: none !important;
+  background: transparent !important;
+  color: #374151 !important;
+  border-radius: 6px !important;
+  outline: none !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+}
+
+/* FIXED: Compact Date and Time Inputs with proper visibility */
+.airport-employee-container .airport-date-input-compact,
+.airport-employee-container .airport-time-input-compact {
+  flex: 1 !important;
+  height: 40px !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  position: relative !important;
+}
+
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root {
+  height: 40px !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  width: 100% !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  position: relative !important;
+}
+
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-input,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-input {
+  padding: 0 40px 0 12px !important;
+  height: 38px !important;
+  line-height: 38px !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  background: transparent !important;
+  border-radius: 6px !important;
+  box-sizing: border-box !important;
+  font-weight: 400 !important;
+  opacity: 1 !important;
+  z-index: 1 !important;
+}
+
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-notchedOutline,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* FIXED: Icon positioning in date/time inputs */
+.airport-employee-container .airport-date-input-compact .MuiInputAdornment-root,
+.airport-employee-container .airport-time-input-compact .MuiInputAdornment-root {
+  position: absolute !important;
+  right: 12px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.airport-employee-container .airport-date-input-compact .MuiInputAdornment-root img,
+.airport-employee-container .airport-time-input-compact .MuiInputAdornment-root img {
+  width: 20px !important;
+  height: 20px !important;
+  opacity: 0.7 !important;
+  display: block !important;
+}
+
+/* Force visibility for text content */
+.airport-employee-container .airport-date-input-compact input,
+.airport-employee-container .airport-time-input-compact input {
+  color: #374151 !important;
+  opacity: 1 !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  z-index: 1 !important;
+  background: transparent !important;
+}
+
+/* Override any Material-UI default hiding */
+.airport-employee-container .MuiInputBase-input:not(:placeholder-shown) {
+  color: #374151 !important;
+  opacity: 1 !important;
+}
+
+/* Force white background on all Material-UI fieldsets and containers */
+.airport-employee-container .airport-date-input-compact fieldset,
+.airport-employee-container .airport-time-input-compact fieldset,
+.airport-employee-container .airport-date-input-compact .MuiInputBase-formControl,
+.airport-employee-container .airport-time-input-compact .MuiInputBase-formControl {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Override any hover or focus states */
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root:hover,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root:hover,
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root:focus,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root:focus,
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root.Mui-focused,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root.Mui-focused {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-color: #3b82f6 !important;
+}
+
+/* Ensure text visibility on focus/hover */
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root:hover input,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root:hover input,
+.airport-employee-container .airport-date-input-compact .MuiOutlinedInput-root.Mui-focused input,
+.airport-employee-container .airport-time-input-compact .MuiOutlinedInput-root.Mui-focused input {
+  color: #374151 !important;
+  opacity: 1 !important;
+}
+
+/* Additional Material-UI overrides */
+.airport-employee-container .MuiInputBase-root {
+  background: #ffffff !important;
+}
+
+.airport-employee-container .MuiOutlinedInput-root {
+  background: #ffffff !important;
+}
+
+.airport-employee-container .MuiInputBase-input {
+  background: transparent !important;
+  color: #374151 !important;
+}
+
+/* Regular Input Fields */
+.airport-employee-container .airport-input-base {
+  width: 100% !important;
+  height: 40px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.airport-employee-container .airport-input-base input {
+  padding: 0 12px !important;
+  height: 100% !important;
+  width: 100% !important;
+  border: none !important;
+  background: #ffffff !important;
+  color: #374151 !important;
+  border-radius: 6px !important;
+  outline: none !important;
+  font-size: 14px !important;
+}
+
+.airport-employee-container .airport-input-base:focus-within {
+  border-color: #3b82f6 !important;
+  background: #ffffff !important;
+}
+
+/* Date and Time Inputs */
+.airport-employee-container .airport-date-input,
+.airport-employee-container .airport-time-input {
+  flex: 1;
+  height: 40px !important;
+}
+
+.airport-employee-container .airport-date-input .MuiOutlinedInput-root,
+.airport-employee-container .airport-time-input .MuiOutlinedInput-root {
+  height: 40px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+}
+
+.airport-employee-container .airport-date-input .MuiOutlinedInput-input,
+.airport-employee-container .airport-time-input .MuiOutlinedInput-input {
+  padding: 0 40px 0 12px !important;
+  height: 38px !important;
+  line-height: 38px !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  background: #ffffff !important;
+}
+
+.airport-employee-container .airport-date-input .MuiOutlinedInput-notchedOutline,
+.airport-employee-container .airport-time-input .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Select */
+.airport-employee-container .airport-select {
+  height: 40px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.airport-employee-container .airport-select .MuiSelect-select {
+  padding: 0 12px !important;
+  height: 38px !important;
+  line-height: 38px !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  border: none !important;
+  background: #ffffff !important;
+}
+
+.airport-employee-container .airport-select .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+/* Booking Details */
+.airport-booking-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.airport-booking-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Contact Details */
+.airport-contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.airport-contact-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.airport-mobile-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.airport-checkbox {
+  padding: 0 !important;
+  margin-right: 4px !important;
+}
+
+.airport-note-text {
+  font-size: 11px;
+  color: #29ABE2;
+  line-height: 1.3;
+}
+
+/* Comment Input */
+.airport-employee-container .airport-comment-input {
+  min-height: 70px !important;
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  padding: 10px 12px !important;
+  font-size: 14px !important;
+  color: #374151 !important;
+  box-sizing: border-box !important;
+  resize: vertical !important;
+  width: 100% !important;
+}
+
+.airport-employee-container .airport-comment-input textarea {
+  border: none !important;
+  background: #ffffff !important;
+  resize: none !important;
+  font-family: inherit !important;
+  color: #374151 !important;
+}
+
+/* Submit Button */
+.airport-submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.airport-submit-btn {
+  background: #29ABE2 !important;
+  color: white !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  padding: 10px 28px !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+}
+
+.airport-submit-btn:hover {
+  background: #29ABE2 !important;
+}
+
+/* Note Section */
+.airport-note-pin {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+  position: relative;
+  right: -300px;
+}
+
+.airport-note-section {
+  position: relative;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+  background: #ffffff;
+  width: 500px;
+  right: -70px;
+}
+
+.airport-note-close {
+  position: absolute !important;
+  top: 6px !important;
+  right: 6px !important;
+  padding: 4px !important;
+}
+
+.airport-note-close img {
+  width: 14px;
+  height: 14px;
+}
+
+.airport-note-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.airport-note-list {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.5;
+}
+
+.airport-note-list li {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.airport-note-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .airport-employee-main {
+    flex-direction: column;
+  }
+  
+  .airport-employee-right {
+    width: 100%;
+  }
+  
+  .airport-flight-details-row,
+  .airport-flight-details-row-both,
+  .airport-flight-details-row-both-arrival,
+  .airport-booking-row,
+  .airport-contact-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .airport-upload-horizontal-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
